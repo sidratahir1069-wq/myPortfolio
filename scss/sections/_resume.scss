@@ -1,0 +1,171 @@
+// ==========================================================================
+// Resume Section — Centered Header, Action Buttons & Embedded PDF Viewer
+// ==========================================================================
+
+.resume {
+  position: relative;
+  padding: 5.5rem 0;
+  background: var(--bg-primary);
+  border-top: 1px solid var(--border-subtle);
+  overflow: hidden;
+  scroll-margin-top: $navbar-height;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(680px, 90vw);
+    height: 360px;
+    border-radius: 50%;
+    background: radial-gradient(
+      ellipse at center,
+      rgba(0, 245, 255, 0.08) 0%,
+      rgba(139, 92, 246, 0.08) 45%,
+      transparent 72%
+    );
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  &__container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.25rem;
+  }
+
+  // ---------- Centered Header ----------
+  &__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 680px;
+  }
+
+  &__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-family: $font-mono;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: $accent-cyan;
+    margin-bottom: 0.75rem;
+
+    &::before,
+    &::after {
+      content: '';
+      width: 20px;
+      height: 2px;
+      background: $gradient-cyan-blue;
+      border-radius: $radius-full;
+    }
+  }
+
+  &__heading {
+    font-size: clamp(2rem, 4vw, 2.95rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    color: var(--text-primary);
+    margin-bottom: 0.75rem;
+  }
+
+  &__heading-accent {
+    @include gradient-text($gradient-futuristic);
+  }
+
+  &__subtitle {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--text-muted);
+    margin-bottom: 1.75rem;
+  }
+
+  // ---------- Centered Action Buttons ----------
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.9rem;
+
+    @include respond-to(sm) {
+      width: 100%;
+
+      .btn {
+        width: 100%;
+      }
+    }
+  }
+
+  &__btn {
+    border-radius: $radius-sm;
+    padding: 0.72rem 1.35rem;
+    border-color: var(--border-subtle);
+  }
+
+  // ---------- Large Embedded PDF Viewer ----------
+  &__viewer-shell {
+    position: relative;
+    width: 100%;
+    max-width: 980px;
+    padding: 1px;
+    border-radius: $radius-lg;
+    background: linear-gradient(
+      135deg,
+      rgba(0, 245, 255, 0.32),
+      rgba(59, 130, 246, 0.22),
+      rgba(139, 92, 246, 0.35)
+    );
+    box-shadow:
+      0 24px 60px -22px rgba(0, 0, 0, 0.7),
+      0 0 36px rgba(0, 245, 255, 0.08);
+    transition: box-shadow $transition-base, transform $transition-base;
+
+    &:hover {
+      box-shadow:
+        0 28px 66px -22px rgba(0, 0, 0, 0.75),
+        0 0 42px rgba(0, 245, 255, 0.16);
+    }
+  }
+
+  &__viewer {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: calc(#{$radius-lg} - 1px);
+    background: #2b2b2b;
+  }
+
+  &__frame-wrap {
+    position: relative;
+    width: 100%;
+    height: clamp(540px, 78vh, 880px);
+    background: #2b2b2b;
+
+    @include respond-to(md) {
+      height: clamp(440px, 68vh, 640px);
+    }
+  }
+
+  &__iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #2b2b2b;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resume__viewer-shell {
+    transition: none;
+  }
+}

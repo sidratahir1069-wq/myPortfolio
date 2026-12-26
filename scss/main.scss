@@ -1,0 +1,20 @@
+// ==========================================================================
+// Main SCSS Entry Point — Imports Base & Section Modules
+// ==========================================================================
+
+@import 'variables';
+@import 'mixins';
+@import 'base';
+@import 'animations';
+
+// Section modules (added incrementally as each section is approved)
+@import 'sections/navbar';
+@import 'sections/hero';
+@import 'sections/about';
+@import 'sections/skills';
+@import 'sections/experience';
+@import 'sections/projects';
+@import 'sections/resume';
+@import 'sections/education';
+@import 'sections/contact';
+@import 'sections/footer';

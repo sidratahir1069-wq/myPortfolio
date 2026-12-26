@@ -1,0 +1,36 @@
+// ==========================================================================
+// Mixins — Responsive Breakpoints, Glassmorphism & Gradient Utilities
+// ==========================================================================
+
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == sm {
+    @media (max-width: $bp-sm) { @content; }
+  } @else if $breakpoint == md {
+    @media (max-width: $bp-md) { @content; }
+  } @else if $breakpoint == lg {
+    @media (max-width: $bp-lg) { @content; }
+  } @else if $breakpoint == xl {
+    @media (max-width: $bp-xl) { @content; }
+  }
+}
+
+@mixin glass-card($blur: 14px) {
+  background: $bg-surface;
+  backdrop-filter: blur($blur);
+  -webkit-backdrop-filter: blur($blur);
+  border: 1px solid $border-subtle;
+  border-radius: $radius-md;
+  box-shadow: $shadow-card;
+}
+
+@mixin gradient-text($gradient: $gradient-futuristic) {
+  background: $gradient;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@mixin focus-ring {
+  outline: 2px solid $accent-cyan;
+  outline-offset: 3px;
+}

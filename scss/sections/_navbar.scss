@@ -1,0 +1,260 @@
+// ==========================================================================
+// Navbar Section — Sticky Header, Active Indicator, Theme Toggle & Mobile Menu
+// ==========================================================================
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: $navbar-height;
+  z-index: 1000;
+  background: var(--navbar-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background $transition-base, border-color $transition-base, box-shadow $transition-base;
+
+  &.is-scrolled {
+    background: var(--navbar-scrolled-bg);
+    border-bottom-color: var(--border-cyan);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+  }
+
+  &__inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  &__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-weight: 700;
+    font-size: 1.08rem;
+    letter-spacing: -0.01em;
+    flex-shrink: 0;
+
+    &:hover .navbar__logo-badge {
+      box-shadow: 0 0 18px rgba(0, 245, 255, 0.5);
+      transform: translateY(-1px);
+    }
+  }
+
+  &__logo-badge {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-family: $font-mono;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: $bg-primary;
+    background: $gradient-futuristic;
+    box-shadow: 0 0 14px rgba(0, 245, 255, 0.3);
+    transition: box-shadow $transition-fast, transform $transition-fast;
+  }
+
+  &__brand-name {
+    color: var(--text-primary);
+  }
+
+  &__menu {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+
+    @include respond-to(lg) {
+      position: fixed;
+      top: $navbar-height;
+      left: 0;
+      width: 100%;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.5rem;
+      padding: 1.25rem 1.5rem 1.75rem;
+      background: var(--mobile-menu-bg);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-cyan);
+      transform: translateY(-120%);
+      opacity: 0;
+      visibility: hidden;
+      transition: transform $transition-base, opacity $transition-base, visibility $transition-base;
+
+      &.is-open {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+      }
+    }
+  }
+
+  &__links {
+    display: flex;
+    align-items: center;
+    gap: 1.35rem;
+
+    @include respond-to(lg) {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.2rem;
+    }
+  }
+
+  &__link {
+    position: relative;
+    padding: 0.45rem 0.15rem;
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    transition: color $transition-fast;
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      border-radius: $radius-full;
+      background: $gradient-cyan-blue;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform $transition-base;
+    }
+
+    &:hover,
+    &.is-active {
+      color: var(--text-primary);
+    }
+
+    &.is-active::after,
+    &:hover::after {
+      transform: scaleX(1);
+    }
+
+    @include respond-to(lg) {
+      display: block;
+      padding: 0.7rem 0.5rem;
+      font-size: 1rem;
+
+      &::after {
+        display: none;
+      }
+
+      &.is-active {
+        color: $accent-blue;
+      }
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    flex-shrink: 0;
+
+    @include respond-to(lg) {
+      margin-top: 0.65rem;
+      width: 100%;
+    }
+  }
+
+  &__theme-toggle {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: var(--toggle-bg);
+    border: 1px solid var(--border-subtle);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: border-color $transition-fast, transform $transition-fast, background $transition-fast, box-shadow $transition-fast;
+
+    svg {
+      width: 19px;
+      height: 19px;
+    }
+
+    .icon-sun {
+      color: #facc15;
+      display: block;
+    }
+
+    .icon-moon {
+      color: #3b82f6;
+      display: none;
+    }
+
+    &:hover {
+      border-color: var(--border-cyan);
+      transform: translateY(-1px);
+      box-shadow: 0 0 14px rgba(0, 245, 255, 0.2);
+    }
+  }
+
+  &__cta {
+    flex-shrink: 0;
+
+    @include respond-to(lg) {
+      flex: 1;
+    }
+  }
+
+  &__toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    border-radius: $radius-sm;
+    border: 1px solid var(--border-subtle);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    transition: border-color $transition-fast, background $transition-fast;
+
+    &:hover {
+      border-color: var(--border-cyan);
+      background: rgba(0, 245, 255, 0.06);
+    }
+
+    @include respond-to(lg) {
+      display: inline-flex;
+    }
+  }
+
+  &__toggle-bar {
+    width: 20px;
+    height: 2px;
+    background: var(--text-primary);
+    border-radius: $radius-full;
+    transition: transform $transition-fast, opacity $transition-fast;
+  }
+
+  &__toggle[aria-expanded='true'] {
+    .navbar__toggle-bar:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+    .navbar__toggle-bar:nth-child(2) {
+      opacity: 0;
+    }
+    .navbar__toggle-bar:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+  }
+}
+
+[data-theme='light'] .navbar__theme-toggle {
+  .icon-sun {
+    display: none;
+  }
+
+  .icon-moon {
+    display: block;
+  }
+}

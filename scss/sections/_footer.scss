@@ -1,0 +1,307 @@
+// ==========================================================================
+// Footer Section — Polished 3-Column Layout with Subtle Futuristic Animations
+// ==========================================================================
+
+.footer {
+  position: relative;
+  padding: 3.25rem 0 1.85rem;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-subtle);
+  overflow: hidden;
+
+  // Animated top gradient hairline
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(0, 245, 255, 0.55) 25%,
+      rgba(59, 130, 246, 0.6) 50%,
+      rgba(139, 92, 246, 0.55) 75%,
+      transparent 100%
+    );
+    background-size: 200% 100%;
+    animation: gradientShift 10s linear infinite;
+    pointer-events: none;
+  }
+
+  // Subtle ambient background glow
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -45%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(760px, 95vw);
+    height: 260px;
+    border-radius: 50%;
+    background: radial-gradient(
+      ellipse at center,
+      rgba(0, 245, 255, 0.06) 0%,
+      rgba(139, 92, 246, 0.06) 45%,
+      transparent 72%
+    );
+    pointer-events: none;
+  }
+
+  &__container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: $container-max;
+    margin-inline: auto;
+    padding-inline: $container-padding;
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+  }
+
+  &__top {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1.35fr) minmax(0, 0.9fr);
+    gap: 2.5rem;
+    align-items: start;
+
+    @include respond-to(lg) {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+  }
+
+  // Column 1 — Brand
+  &__brand-col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+    min-width: 0;
+  }
+
+  &__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    &:hover .footer__logo-badge {
+      transform: translateY(-2px);
+      box-shadow: 0 0 18px rgba(0, 245, 255, 0.45);
+    }
+  }
+
+  &__logo-badge {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-family: $font-mono;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: $bg-primary;
+    background: $gradient-futuristic;
+    box-shadow: 0 0 14px rgba(0, 245, 255, 0.22);
+    transition: transform $transition-fast, box-shadow $transition-fast;
+    flex-shrink: 0;
+  }
+
+  &__brand-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  &__name {
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    line-height: 1.2;
+  }
+
+  &__role {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+  }
+
+  &__intro {
+    max-width: 340px;
+    font-size: 0.88rem;
+    line-height: 1.65;
+    color: var(--text-secondary);
+  }
+
+  // Column Headings
+  &__col-title {
+    font-family: $font-mono;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: $accent-cyan;
+    margin-bottom: 0.95rem;
+  }
+
+  // Column 2 — Quick Links (Single Vertical Column)
+  &__nav-col {
+    min-width: 0;
+  }
+
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  &__nav-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    width: fit-content;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    border-radius: 4px;
+    transition: color $transition-fast, transform $transition-fast;
+
+    &::before {
+      content: '';
+      width: 0;
+      height: 2px;
+      border-radius: $radius-full;
+      background: $gradient-cyan-blue;
+      transition: width $transition-fast;
+    }
+
+    &:hover {
+      color: var(--text-primary);
+      transform: translateX(3px);
+
+      &::before {
+        width: 10px;
+      }
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+  }
+
+  // Column 3 — Connect
+  &__connect-col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+  }
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  &__icon-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
+    transition: color $transition-fast, border-color $transition-fast, transform $transition-fast, box-shadow $transition-fast, background $transition-fast;
+
+    svg {
+      width: 18px;
+      height: 18px;
+      transition: transform $transition-fast;
+    }
+
+    &:hover {
+      color: $accent-cyan;
+      background: rgba(0, 245, 255, 0.08);
+      border-color: var(--border-cyan);
+      box-shadow: 0 0 18px rgba(0, 245, 255, 0.24);
+      transform: translateY(-3px);
+
+      svg {
+        transform: scale(1.08);
+      }
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+  }
+
+  // Bottom Bar
+  &__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: 1.35rem;
+    border-top: 1px solid var(--border-subtle);
+
+    @include respond-to(sm) {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
+  &__copy {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+  }
+
+  &__back-to-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.48rem 0.95rem;
+    border-radius: $radius-full;
+    background: var(--bg-surface);
+    border: 1px solid rgba(139, 92, 246, 0.35);
+    color: var(--text-secondary);
+    font-size: 0.84rem;
+    font-weight: 600;
+    transition: color $transition-fast, border-color $transition-fast, transform $transition-fast, box-shadow $transition-fast, background $transition-fast;
+
+    svg {
+      width: 15px;
+      height: 15px;
+      color: $accent-cyan;
+      transition: transform $transition-fast;
+    }
+
+    &:hover {
+      color: var(--text-primary);
+      background: rgba(0, 245, 255, 0.08);
+      border-color: $accent-cyan;
+      box-shadow: 0 0 16px rgba(0, 245, 255, 0.2);
+      transform: translateY(-2px);
+
+      svg {
+        transform: translateY(-2px);
+      }
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer::before {
+    animation: none;
+  }
+}

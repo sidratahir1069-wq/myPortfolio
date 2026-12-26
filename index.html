@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sidra Tahir | Junior .NET Full Stack Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Sidra Tahir, Junior .NET Full Stack Developer specializing in C#, ASP.NET Core, Web API, Entity Framework Core, SQL Server, and React.js."
+  />
+  <meta name="author" content="Sidra Tahir" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Compiled Stylesheet -->
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- ===================================================================
+       1. NAVIGATION BAR
+  ==================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="navbar__brand" aria-label="Sidra Tahir Home">
+        <span class="navbar__logo-badge" aria-hidden="true">ST</span>
+        <span class="navbar__brand-name">Sidra Tahir</span>
+      </a>
+
+      <button
+        type="button"
+        class="navbar__toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+
+      <nav class="navbar__menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="navbar__links">
+          <li><a href="#home" class="navbar__link is-active">Home</a></li>
+          <li><a href="#about" class="navbar__link">About</a></li>
+          <li><a href="#skills" class="navbar__link">Skills</a></li>
+          <li><a href="#experience" class="navbar__link">Experience</a></li>
+          <li><a href="#projects" class="navbar__link">Projects</a></li>
+          <li><a href="#resume" class="navbar__link">Resume</a></li>
+          <li><a href="#contact" class="navbar__link">Contact</a></li>
+        </ul>
+
+        <div class="navbar__actions">
+          <button
+            type="button"
+            class="navbar__theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle light and dark mode"
+            aria-pressed="false"
+            title="Switch theme"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+
+          <a href="#contact" class="btn btn--primary btn--sm navbar__cta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3z" />
+              <path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z" />
+            </svg>
+            Get in Touch
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =================================================================
+         2. HERO / HOME SECTION
+    ================================================================== -->
+    <section class="hero" id="home" aria-labelledby="hero-name">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <span class="hero__eyebrow">
+            <span class="hero__eyebrow-dot" aria-hidden="true"></span>
+            Full Stack Developer
+          </span>
+
+          <h1 class="hero__name" id="hero-name">Sidra Tahir</h1>
+          <p class="hero__title">Junior .NET Full Stack Developer</p>
+
+          <p class="hero__intro">
+            I build practical web applications with a focus on .NET technologies, clean
+            architecture, and modern frontend development.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              View My Work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+
+            <a href="#contact" class="btn btn--secondary">Contact Me</a>
+          </div>
+
+          <div class="hero__socials" aria-label="Profile details and social links">
+            <a
+              href="https://www.linkedin.com/in/sidratahir05/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hero__social-link"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              LinkedIn
+            </a>
+
+            <span class="hero__meta-divider" aria-hidden="true"></span>
+
+            <span class="hero__meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+              1 Year Experience
+            </span>
+
+            <span class="hero__meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Bahawalpur, Pakistan
+            </span>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__portrait-stage">
+            <div class="hero__portrait-glow" aria-hidden="true"></div>
+            <div class="hero__ring-outer" aria-hidden="true"></div>
+            <div class="hero__ring-orbit" aria-hidden="true"></div>
+
+            <div class="hero__portrait-frame">
+              <img
+                src="assets/images/portrait/sidra-tahir.jpg"
+                alt="Portrait of Sidra Tahir, Junior .NET Full Stack Developer"
+                class="hero__portrait-img"
+                width="360"
+                height="360"
+              />
+            </div>
+
+            <div class="hero__particles" aria-hidden="true">
+              <span class="hero__particle hero__particle--1"></span>
+              <span class="hero__particle hero__particle--2"></span>
+              <span class="hero__particle hero__particle--3"></span>
+              <span class="hero__particle hero__particle--4"></span>
+              <span class="hero__particle hero__particle--5"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         3. ABOUT ME SECTION
+    ================================================================== -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="container about__container">
+        <header class="about__header reveal">
+          <span class="about__label">GET TO KNOW ME</span>
+          <h2 class="about__heading" id="about-heading">
+            About <span class="about__heading-accent">Me</span>
+          </h2>
+        </header>
+
+        <!-- Three Main Cards in One Horizontal Row on Desktop -->
+        <div class="about__cards">
+          <!-- Card 1 — Personal Introduction (Wider) -->
+          <article class="about__card about__card--intro reveal">
+            <div>
+              <div class="about__profile-top">
+                <h3 class="about__profile-name">Sidra Tahir</h3>
+                <span class="about__profile-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  Bahawalpur, Pakistan
+                </span>
+              </div>
+
+              <p class="about__profile-role">.NET Full Stack Developer</p>
+
+              <p class="about__profile-bio">
+                I am a .NET Full Stack Developer who enjoys building practical web applications and
+                solving real-world business problems. I work with C#, ASP.NET Core, SQL Server and
+                React.js, and I am interested in understanding the complete development process
+                &mdash; from database design and backend logic to responsive user interfaces.
+              </p>
+            </div>
+
+            <p class="about__profile-edu">
+              <strong>BS Information Technology</strong> &mdash; The Islamia University of
+              Bahawalpur
+            </p>
+          </article>
+
+          <!-- Card 2 — Projects & Contributions -->
+          <article class="about__card about__card--stat reveal">
+            <div class="about__metric-wrap">
+              <span class="about__metric-tag">Overview</span>
+              <span class="about__metric-value" data-countup="5">5</span>
+              <h3 class="about__metric-label">Projects &amp; Contributions</h3>
+              <p class="about__metric-desc">
+                Personal projects, client work and internship contribution.
+              </p>
+            </div>
+
+            <div class="about__contrib-list" aria-label="Included projects and contributions">
+              <span class="about__contrib-pill">ERP System</span>
+              <span class="about__contrib-pill">NexoraCRM</span>
+              <span class="about__contrib-pill">Travva</span>
+              <span class="about__contrib-pill">Aurelia</span>
+              <span class="about__contrib-pill">IAMS</span>
+            </div>
+          </article>
+
+          <!-- Card 3 — Development Experience -->
+          <article class="about__card about__card--exp reveal">
+            <div class="about__metric-wrap">
+              <span class="about__metric-tag">Experience</span>
+              <span class="about__metric-value">1+</span>
+              <h3 class="about__metric-label">Year of Experience</h3>
+              <p class="about__metric-desc">
+                Learning, building and contributing to software projects.
+              </p>
+            </div>
+
+            <div class="about__contrib-list" aria-label="Current technical focus">
+              <span class="about__contrib-pill">C# &amp; .NET</span>
+              <span class="about__contrib-pill">SQL Server</span>
+              <span class="about__contrib-pill">React.js</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Development Journey — Below the Three Cards -->
+        <div class="about__journey">
+          <div class="about__journey-header reveal">
+            <h3 class="about__journey-title">My Development Journey</h3>
+            <p class="about__journey-subtitle">
+              A journey of learning, building, and contributing to practical software projects.
+            </p>
+          </div>
+
+          <div class="about__timeline">
+            <!-- Entry 1 — Technical Training -->
+            <article class="about__entry reveal">
+              <div class="about__entry-top">
+                <h4 class="about__entry-title">Technical Training</h4>
+                <span class="about__entry-badge">6 Months</span>
+              </div>
+              <p class="about__entry-desc">
+                Completed a six-month technical training course to strengthen my software
+                development fundamentals.
+              </p>
+            </article>
+
+            <!-- Entry 2 — Frontend Developer Intern -->
+            <article class="about__entry reveal">
+              <div class="about__entry-top">
+                <h4 class="about__entry-title">Frontend Developer Intern</h4>
+                <span class="about__entry-badge">Internship</span>
+              </div>
+              <p class="about__entry-meta">
+                The Islamia University of Bahawalpur &bull; Internal Audit Management System (IAMS)
+              </p>
+              <p class="about__entry-desc">
+                Worked on frontend development using React.js and TypeScript. Contributed to reusable
+                UI components, Redux Toolkit state management, REST API integration using Axios,
+                and audit management interfaces.
+              </p>
+            </article>
+
+            <!-- Entry 3 — Client Project: Travva -->
+            <article class="about__entry reveal">
+              <div class="about__entry-top">
+                <h4 class="about__entry-title">Client Project: Travva</h4>
+                <span class="about__entry-badge">Delivered</span>
+              </div>
+              <p class="about__entry-meta">Travel Agency Website &bull; AI-Assisted Implementation</p>
+              <p class="about__entry-desc">
+                Developed and delivered a website for a travel agency to showcase its services,
+                destinations, blogs, and contact information. Also worked on email functionality,
+                project setup, configuration, testing, and deployment.
+              </p>
+            </article>
+
+            <!-- Entry 4 — Personal Development Projects -->
+            <article class="about__entry reveal">
+              <div class="about__entry-top">
+                <h4 class="about__entry-title">Personal Development Projects</h4>
+                <span class="about__entry-badge about__entry-badge--purple">Personal Work</span>
+              </div>
+              <ul class="about__project-list">
+                <li class="about__project-item">
+                  <strong>ERP Management System</strong> &mdash; A personal project focused on
+                  organizational and HR workflows, database relationships, and application
+                  development using C#, ASP.NET Core Razor Pages, EF Core and SQL Server.
+                </li>
+                <li class="about__project-item">
+                  <strong>NexoraCRM</strong>
+                  <span class="about__status-inline">In Development</span> &mdash; A personal B2B CRM
+                  project currently in development, focused on company management and customer
+                  relationships using ASP.NET Core Web API, Clean Architecture, EF Core, SQL Server
+                  and React.js.
+                </li>
+                <li class="about__project-item">
+                  <strong>Aurelia</strong> &mdash; A responsive restaurant showcase website focused
+                  on frontend development and user interface design.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         4. TECHNICAL SKILLS SECTION — 3 CATEGORY CARDS
+    ================================================================== -->
+    <section class="skills" id="skills" aria-labelledby="skills-heading">
+      <div class="container skills__container">
+        <header class="skills__header reveal">
+          <span class="skills__label">TECHNICAL SKILLS</span>
+          <h2 class="skills__heading" id="skills-heading">
+            Core <span class="skills__heading-accent">Capabilities</span>
+          </h2>
+          <p class="skills__subtitle">
+            Focused tools and technologies I use across frontend, backend, and data workflows.
+          </p>
+        </header>
+
+        <div class="skills__grid">
+          <!-- Card 1 — Frontend Development -->
+          <article class="skills__card reveal" aria-labelledby="skills-frontend-title">
+            <div class="skills__card-head">
+              <div class="skills__card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </div>
+              <h3 class="skills__card-title" id="skills-frontend-title">Frontend Development</h3>
+            </div>
+
+            <ul class="skills__list">
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">HTML5 / CSS3 / SCSS</span><span class="skills__percent">90%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.9"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">JavaScript (ES6+)</span><span class="skills__percent">84%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.84"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">React.js</span><span class="skills__percent">82%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.82"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">TypeScript</span><span class="skills__percent">78%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.78"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">Redux Toolkit &amp; Redux-Saga</span><span class="skills__percent">74%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.74"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">Axios</span><span class="skills__percent">80%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.8"></span></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Card 2 — Backend Development -->
+          <article class="skills__card skills__card--backend reveal" aria-labelledby="skills-backend-title">
+            <div class="skills__card-head">
+              <div class="skills__card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="7" rx="2" />
+                  <rect x="2" y="14" width="20" height="7" rx="2" />
+                  <line x1="6" y1="6.5" x2="6.01" y2="6.5" />
+                  <line x1="6" y1="17.5" x2="6.01" y2="17.5" />
+                </svg>
+              </div>
+              <h3 class="skills__card-title" id="skills-backend-title">Backend Development</h3>
+            </div>
+
+            <ul class="skills__list">
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">C#</span><span class="skills__percent">85%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.85"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">ASP.NET Core</span><span class="skills__percent">82%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.82"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">ASP.NET Core Web API</span><span class="skills__percent">80%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.8"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">ASP.NET Core Razor Pages</span><span class="skills__percent">72%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.72"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">Entity Framework Core</span><span class="skills__percent">80%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.8"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">LINQ &amp; REST APIs</span><span class="skills__percent">78%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.78"></span></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Card 3 — Cloud, DevOps & Database -->
+          <article class="skills__card skills__card--cloud reveal" aria-labelledby="skills-cloud-title">
+            <div class="skills__card-head">
+              <div class="skills__card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                  <path d="M3 12a9 3 0 0 0 18 0" />
+                </svg>
+              </div>
+              <h3 class="skills__card-title" id="skills-cloud-title">Cloud, DevOps &amp; Database</h3>
+            </div>
+
+            <ul class="skills__list">
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">SQL Server &amp; Relational Design</span><span class="skills__percent">82%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.82"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">Git &amp; GitHub</span><span class="skills__percent">80%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.8"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">Postman (API Testing)</span><span class="skills__percent">82%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.82"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">Vercel &amp; Netlify Deployment</span><span class="skills__percent">74%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.74"></span></div>
+              </li>
+              <li class="skills__row">
+                <div class="skills__row-meta"><span class="skills__name">Visual Studio &amp; VS Code</span><span class="skills__percent">86%</span></div>
+                <div class="skills__track" aria-hidden="true"><span class="skills__bar" style="--level: 0.86"></span></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         5. PROFESSIONAL EXPERIENCE SECTION
+    ================================================================== -->
+    <section class="experience" id="experience" aria-labelledby="experience-heading">
+      <div class="container experience__container">
+        <header class="experience__header reveal">
+          <span class="experience__label">EXPERIENCE</span>
+          <h2 class="experience__heading" id="experience-heading">
+            Professional <span class="experience__heading-accent">Experience</span>
+          </h2>
+        </header>
+
+        <article class="experience__card reveal" aria-labelledby="exp-iub-role">
+          <div class="experience__card-top">
+            <h3 class="experience__role" id="exp-iub-role">Frontend Developer Intern</h3>
+            <div class="experience__badges">
+              <span class="experience__badge">Internship</span>
+              <span class="experience__badge experience__badge--date">Jul 2026 &ndash; Sep 2026</span>
+            </div>
+          </div>
+
+          <p class="experience__meta">
+            The Islamia University of Bahawalpur (IUB) &bull; Internal Audit Management System (IAMS)
+          </p>
+
+          <p class="experience__overview">
+            An Internal Audit Management System designed to support audit record creation, tracking,
+            and reporting workflows.
+          </p>
+
+          <ul class="experience__list">
+            <li>Developed responsive frontend interfaces using React.js and TypeScript.</li>
+            <li>Created reusable UI components, including forms, tables, modals, and buttons.</li>
+            <li>Implemented centralized state management using Redux Toolkit.</li>
+            <li>Integrated REST APIs using Axios and applied frontend form validation.</li>
+            <li>Tested API request and response handling using Postman.</li>
+          </ul>
+
+          <p class="experience__note">
+            My contribution focused on frontend development; backend APIs and role-based permissions
+            were handled by other team members.
+          </p>
+
+          <ul class="experience__tags" aria-label="Technologies used">
+            <li>React.js</li>
+            <li>TypeScript</li>
+            <li>Redux Toolkit</li>
+            <li>Axios</li>
+            <li>REST APIs</li>
+            <li>Postman</li>
+            <li>Git</li>
+            <li>GitHub</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         5. PROJECTS SECTION
+    ================================================================== -->
+    <section class="projects" id="projects" aria-labelledby="projects-heading">
+      <div class="container projects__container">
+        <header class="projects__header reveal">
+          <span class="projects__label">SELECTED WORK</span>
+          <h2 class="projects__heading" id="projects-heading">
+            Projects I've <span class="projects__heading-accent">Worked On</span>
+          </h2>
+          <p class="projects__subtitle">
+            From business management applications to client-facing websites, these projects
+            reflect my hands-on experience in building practical applications and responsive
+            web experiences.
+          </p>
+        </header>
+
+        <!-- ============ Category Tabs ============ -->
+        <div class="projects__tabs reveal" role="tablist" aria-label="Project categories">
+          <button
+            type="button"
+            class="projects__tab is-active"
+            id="tab-business"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-business"
+            data-tab-target="panel-business"
+            tabindex="0"
+          >
+            Business Applications
+          </button>
+          <button
+            type="button"
+            class="projects__tab"
+            id="tab-web"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-web"
+            data-tab-target="panel-web"
+            tabindex="-1"
+          >
+            Web Experiences
+          </button>
+        </div>
+
+        <!-- ============ Category 1: Business Applications ============ -->
+        <div class="projects__panel is-active" id="panel-business" role="tabpanel" aria-labelledby="tab-business">
+          <div class="projects__grid">
+            <!-- Project 1 — ERP -->
+            <div class="projects__item">
+              <article class="project-card" aria-labelledby="project-erp-title">
+                <figure class="project-card__media">
+                  <img
+                    src="assets/images/projects/erp/erp.jpg"
+                    alt="ERP Management System shifts list page with a sidebar menu and a table of shifts with edit, details and delete actions"
+                    width="1600" height="1000" loading="lazy" decoding="async"
+                  />
+                </figure>
+                <div class="project-card__body">
+                  <h4 class="project-card__title" id="project-erp-title">ERP Management System</h4>
+                  <p class="project-card__overview">
+                    ERP-style application supporting organizational and HR workflows.
+                  </p>
+                  <ul class="project-tags" aria-label="Technologies used">
+                    <li>C#</li>
+                    <li>Razor Pages</li>
+                    <li>EF Core</li>
+                    <li>SQL Server</li>
+                  </ul>
+                  <div class="project-card__actions">
+                    <button type="button" class="btn btn--primary btn--sm" data-modal-open="modal-erp" aria-haspopup="dialog">
+                      View Details
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Project 2 — NexoraCRM -->
+            <div class="projects__item">
+              <article class="project-card" aria-labelledby="project-nexora-title">
+                <figure class="project-card__media">
+                  <img
+                    src="assets/images/projects/nexoracrm/Screenshot 2026-12-12 131859.png"
+                    alt="NexoraCRM company directory page with summary cards and a searchable list of companies"
+                    width="1600" height="1000" loading="lazy" decoding="async"
+                  />
+                </figure>
+                <div class="project-card__body">
+                  <div class="project-meta">
+                    <span class="project-status project-status--progress">In Development</span>
+                  </div>
+                  <h4 class="project-card__title" id="project-nexora-title">NexoraCRM</h4>
+                  <p class="project-card__overview">
+                    B2B CRM for software houses to manage company records and relationships.
+                  </p>
+                  <ul class="project-tags" aria-label="Main technologies used">
+                    <li>Web API</li>
+                    <li>EF Core</li>
+                    <li>SQL Server</li>
+                    <li>React.js</li>
+                  </ul>
+                  <div class="project-card__actions">
+                    <button type="button" class="btn btn--primary btn--sm" data-modal-open="modal-nexora" aria-haspopup="dialog">
+                      View Details
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============ Category 2: Web Experiences ============ -->
+        <div class="projects__panel" id="panel-web" role="tabpanel" aria-labelledby="tab-web" hidden>
+          <div class="projects__grid">
+            <!-- Project 3 — Travva -->
+            <div class="projects__item">
+              <article class="project-card" aria-labelledby="project-travva-title">
+                <figure class="project-card__media">
+                  <img
+                    src="assets/images/projects/travva/Screenshot 2026-09-20 010050.png"
+                    alt="Travva travel agency website home page with a city skyline hero and a trip search bar"
+                    width="1600" height="1000" loading="lazy" decoding="async"
+                  />
+                </figure>
+                <div class="project-card__body">
+                  <div class="project-meta">
+                    <span class="project-status project-status--delivered">Delivered</span>
+                  </div>
+                  <h4 class="project-card__title" id="project-travva-title">Travva</h4>
+                  <p class="project-card__overview">
+                    Travel agency website showcasing destinations, services, blogs and contact info.
+                  </p>
+                  <ul class="project-tags" aria-label="Technologies used">
+                    <li>React.js</li>
+                    <li>Tailwind CSS</li>
+                  </ul>
+                  <div class="project-card__actions">
+                    <button type="button" class="btn btn--primary btn--sm" data-modal-open="modal-travva" aria-haspopup="dialog">
+                      View Details
+                    </button>
+                    <a href="https://travva.netlify.app/" target="_blank" rel="noopener noreferrer"
+                       class="btn btn--secondary btn--sm" aria-label="Visit Travva live website (opens in a new tab)">
+                      Visit Site
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Project 4 — Aurelia -->
+            <div class="projects__item">
+              <article class="project-card" aria-labelledby="project-aurelia-title">
+                <figure class="project-card__media">
+                  <img
+                    src="assets/images/projects/aurelia/Screenshot 2026-12-18 210816.png"
+                    alt="Aurelia Artisan Dining restaurant website with a dining room photo and a heading about fine food"
+                    width="1600" height="1000" loading="lazy" decoding="async"
+                  />
+                </figure>
+                <div class="project-card__body">
+                  <h4 class="project-card__title" id="project-aurelia-title">Aurelia</h4>
+                  <p class="project-card__overview">
+                    Responsive restaurant showcase website focused on modern UI presentation.
+                  </p>
+                  <ul class="project-tags" aria-label="Technologies used">
+                    <li>React.js</li>
+                    <li>Tailwind CSS</li>
+                  </ul>
+                  <div class="project-card__actions">
+                    <button type="button" class="btn btn--primary btn--sm" data-modal-open="modal-aurelia" aria-haspopup="dialog">
+                      View Details
+                    </button>
+                    <a href="https://aureliares.netlify.app/" target="_blank" rel="noopener noreferrer"
+                       class="btn btn--secondary btn--sm" aria-label="Visit Aurelia live website (opens in a new tab)">
+                      Visit Site
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============ Detail Modals (native <dialog>) ============ -->
+
+        <!-- Modal — ERP -->
+        <dialog class="project-modal" id="modal-erp" aria-labelledby="modal-erp-title">
+          <button type="button" class="project-modal__close" data-modal-close aria-label="Close ERP Management System details">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+          <div class="project-modal__scroll">
+            <figure class="project-modal__media">
+              <img src="assets/images/projects/erp/erp.jpg"
+                   alt="ERP Management System shifts list page" width="1600" height="1000" loading="lazy" decoding="async" />
+            </figure>
+            <div class="project-modal__content">
+              <div class="project-meta">
+                <span class="project-type">Personal Full-Stack Project</span>
+              </div>
+              <h3 class="project-modal__title" id="modal-erp-title">ERP Management System</h3>
+              <p class="project-modal__overview">
+                An ERP-style management application designed to support organizational and HR workflows.
+              </p>
+              <div class="project-modal__columns">
+                <section class="project-modal__section">
+                  <h4 class="project-label">Functional areas</h4>
+                  <ul class="project-list">
+                    <li>Company Management</li>
+                    <li>Department Management</li>
+                    <li>Employee Management</li>
+                    <li>Attendance Management</li>
+                    <li>Shift Management</li>
+                    <li>Payroll Management</li>
+                    <li>Company Accounts</li>
+                  </ul>
+                </section>
+                <section class="project-modal__section">
+                  <h4 class="project-label">My contribution</h4>
+                  <ul class="project-list">
+                    <li>Planned project requirements and workflows</li>
+                    <li>Designed database tables and relationships</li>
+                    <li>Worked on backend functionality</li>
+                    <li>Reviewed, tested, debugged and refined AI-assisted implementation</li>
+                  </ul>
+                </section>
+              </div>
+              <section class="project-modal__section">
+                <h4 class="project-label">Technologies</h4>
+                <ul class="project-tags">
+                  <li>C#</li><li>ASP.NET Core Razor Pages</li><li>Entity Framework Core</li><li>SQL Server</li>
+                </ul>
+              </section>
+              <div class="project-modal__actions">
+                <button type="button" class="btn btn--secondary btn--sm" data-modal-close>Close</button>
+              </div>
+            </div>
+          </div>
+        </dialog>
+
+        <!-- Modal — NexoraCRM -->
+        <dialog class="project-modal" id="modal-nexora" aria-labelledby="modal-nexora-title">
+          <button type="button" class="project-modal__close" data-modal-close aria-label="Close NexoraCRM details">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+          <div class="project-modal__scroll">
+            <figure class="project-modal__media">
+              <img src="assets/images/projects/nexoracrm/Screenshot 2026-12-12 131859.png"
+                   alt="NexoraCRM company directory page" width="1600" height="1000" loading="lazy" decoding="async" />
+            </figure>
+            <div class="project-modal__content">
+              <div class="project-meta">
+                <span class="project-type">Personal Full-Stack Project</span>
+                <span class="project-status project-status--progress">In Development</span>
+              </div>
+              <h3 class="project-modal__title" id="modal-nexora-title">NexoraCRM</h3>
+              <p class="project-modal__overview">
+                A B2B CRM application designed for small software houses and digital agencies to
+                organize company records and manage business relationships.
+              </p>
+              <p class="project-modal__note">
+                This project is still in development. Only the features listed under
+                "Currently implemented" are complete.
+              </p>
+              <div class="project-modal__columns">
+                <section class="project-modal__section">
+                  <h4 class="project-label">Currently implemented</h4>
+                  <ul class="project-list">
+                    <li>Create company records</li>
+                    <li>View company listings and details</li>
+                    <li>Update company information</li>
+                    <li>Archive companies</li>
+                    <li>View archived companies</li>
+                    <li>Restore archived companies</li>
+                    <li>Delete archived records</li>
+                    <li>Manage Potential, Active Client and Former Client relationship statuses</li>
+                  </ul>
+                </section>
+                <section class="project-modal__section">
+                  <h4 class="project-label">My contribution</h4>
+                  <ul class="project-list">
+                    <li>Designed Company module requirements and business rules</li>
+                    <li>Worked with Clean Architecture</li>
+                    <li>Implemented Repository Pattern and Service Layer</li>
+                    <li>Used Dependency Injection and DTOs</li>
+                    <li>Developed API functionality using ASP.NET Core Web API</li>
+                    <li>Worked with EF Core, LINQ, SQL Server and asynchronous programming</li>
+                    <li>Integrated frontend APIs using Axios</li>
+                    <li>Used Redux Toolkit and Redux-Saga</li>
+                  </ul>
+                </section>
+              </div>
+              <section class="project-modal__section">
+                <h4 class="project-label">Technologies</h4>
+                <ul class="project-tags">
+                  <li>C#</li><li>ASP.NET Core Web API</li><li>Entity Framework Core</li><li>LINQ</li>
+                  <li>SQL Server</li><li>React.js</li><li>Redux Toolkit</li><li>Redux-Saga</li><li>Axios</li>
+                </ul>
+              </section>
+              <div class="project-modal__actions">
+                <button type="button" class="btn btn--secondary btn--sm" data-modal-close>Close</button>
+              </div>
+            </div>
+          </div>
+        </dialog>
+
+        <!-- Modal — Travva -->
+        <dialog class="project-modal" id="modal-travva" aria-labelledby="modal-travva-title">
+          <button type="button" class="project-modal__close" data-modal-close aria-label="Close Travva details">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+          <div class="project-modal__scroll">
+            <figure class="project-modal__media">
+              <img src="assets/images/projects/travva/Screenshot 2026-09-20 010050.png"
+                   alt="Travva travel agency website home page" width="1600" height="1000" loading="lazy" decoding="async" />
+            </figure>
+            <div class="project-modal__content">
+              <div class="project-meta">
+                <span class="project-type">Client Project</span>
+                <span class="project-status project-status--delivered">Delivered</span>
+              </div>
+              <h3 class="project-modal__title" id="modal-travva-title">Travva</h3>
+              <p class="project-modal__overview">
+                A travel agency website designed to showcase the agency's services, destinations,
+                famous places, blogs, testimonials and contact information.
+              </p>
+              <div class="project-modal__columns">
+                <section class="project-modal__section">
+                  <h4 class="project-label">What the website covers</h4>
+                  <ul class="project-list">
+                    <li>Agency services</li>
+                    <li>Destinations and famous places</li>
+                    <li>Blogs</li>
+                    <li>Testimonials</li>
+                    <li>Contact information</li>
+                  </ul>
+                </section>
+                <section class="project-modal__section">
+                  <h4 class="project-label">My contribution</h4>
+                  <ul class="project-list">
+                    <li>Project setup and configuration</li>
+                    <li>Guided AI-assisted implementation</li>
+                    <li>Reviewed and refined generated code</li>
+                    <li>Browser testing and issue resolution</li>
+                    <li>Deployment of the website</li>
+                    <li>Contact email functionality</li>
+                  </ul>
+                </section>
+              </div>
+              <section class="project-modal__section">
+                <h4 class="project-label">Technologies</h4>
+                <ul class="project-tags">
+                  <li>React.js</li><li>Tailwind CSS</li>
+                </ul>
+              </section>
+              <div class="project-modal__actions">
+                <a href="https://travva.netlify.app/" target="_blank" rel="noopener noreferrer"
+                   class="btn btn--primary btn--sm" aria-label="Visit Travva live website (opens in a new tab)">
+                  Visit Site
+                </a>
+                <button type="button" class="btn btn--secondary btn--sm" data-modal-close>Close</button>
+              </div>
+            </div>
+          </div>
+        </dialog>
+
+        <!-- Modal — Aurelia -->
+        <dialog class="project-modal" id="modal-aurelia" aria-labelledby="modal-aurelia-title">
+          <button type="button" class="project-modal__close" data-modal-close aria-label="Close Aurelia details">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+          <div class="project-modal__scroll">
+            <figure class="project-modal__media">
+              <img src="assets/images/projects/aurelia/Screenshot 2026-12-18 210816.png"
+                   alt="Aurelia Artisan Dining restaurant website" width="1600" height="1000" loading="lazy" decoding="async" />
+            </figure>
+            <div class="project-modal__content">
+              <div class="project-meta">
+                <span class="project-type">Personal Frontend Project</span>
+              </div>
+              <h3 class="project-modal__title" id="modal-aurelia-title">Aurelia</h3>
+              <p class="project-modal__overview">
+                A responsive restaurant showcase website focused on presenting the restaurant's
+                identity and online presence.
+              </p>
+              <p class="project-modal__note">
+                This is a frontend showcase website. It is not a restaurant management system and
+                does not include online booking.
+              </p>
+              <section class="project-modal__section">
+                <h4 class="project-label">My contribution</h4>
+                <ul class="project-list">
+                  <li>Project setup and configuration</li>
+                  <li>Reviewed and refined AI-assisted implementation</li>
+                  <li>Browser testing</li>
+                  <li>Deployment of the website</li>
+                </ul>
+              </section>
+              <section class="project-modal__section">
+                <h4 class="project-label">Technologies</h4>
+                <ul class="project-tags">
+                  <li>React.js</li><li>Tailwind CSS</li>
+                </ul>
+              </section>
+              <div class="project-modal__actions">
+                <a href="https://aureliares.netlify.app/" target="_blank" rel="noopener noreferrer"
+                   class="btn btn--primary btn--sm" aria-label="Visit Aurelia live website (opens in a new tab)">
+                  Visit Site
+                </a>
+                <button type="button" class="btn btn--secondary btn--sm" data-modal-close>Close</button>
+              </div>
+            </div>
+          </div>
+        </dialog>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         7. RESUME / CV SECTION
+    ================================================================== -->
+    <section class="resume" id="resume" aria-labelledby="resume-heading">
+      <div class="container resume__container">
+        <header class="resume__header reveal">
+          <span class="resume__label">Resume</span>
+          <h2 class="resume__heading" id="resume-heading">
+           <span class="resume__heading-accent">Resume</span>
+          </h2>
+          <p class="resume__subtitle">
+            My technical profile, internship experience, and academic background
+          </p>
+
+          <div class="resume__actions">
+            <a
+              href="assets/resume/sidra-tahir-resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--secondary resume__btn"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+              View CV in new tab
+            </a>
+
+            <a
+              href="assets/resume/sidra-tahir-resume.pdf"
+              download="Sidra-Tahir-Resume.pdf"
+              class="btn btn--secondary resume__btn"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download CV
+            </a>
+          </div>
+        </header>
+
+        <div class="resume__viewer-shell reveal">
+          <div class="resume__viewer">
+            <div class="resume__frame-wrap">
+              <iframe
+                src="assets/resume/sidra-tahir-resume.pdf#view=FitH"
+                title="Sidra Tahir Resume PDF"
+                class="resume__iframe"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         8. EDUCATION & CERTIFICATIONS SECTION
+    ================================================================== -->
+    <section class="education" id="education" aria-labelledby="education-heading">
+      <div class="container education__container">
+        <header class="education__header reveal">
+          <span class="education__label">ACADEMIC BACKGROUND</span>
+          <h2 class="education__heading" id="education-heading">
+            Education &amp; <span class="education__heading-accent">Certifications</span>
+          </h2>
+        </header>
+
+        <article class="education__degree-card reveal" aria-labelledby="degree-title">
+          <div class="education__degree-info">
+            <div class="education__degree-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="education__degree-title" id="degree-title">BS Information Technology</h3>
+              <p class="education__degree-org">
+                The Islamia University of Bahawalpur (IUB) &bull; Bahawalpur, Pakistan
+              </p>
+            </div>
+          </div>
+
+          <span class="education__status-badge">Currently Pursuing &ndash; 6th Semester</span>
+        </article>
+
+        <p class="education__certs-label reveal">Certifications</p>
+
+        <div class="education__certs-grid">
+          <article class="education__cert-card reveal">
+            <div class="education__cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <h3 class="education__cert-title">Gen AI Application Developer</h3>
+            <p class="education__cert-issuer">Certificate PDF &bull; Top Performer</p>
+            <div class="education__cert-actions">
+              <a
+                href="assets/images/certificates/about_blank.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary btn--sm"
+              >
+                View Certificate
+              </a>
+            </div>
+          </article>
+
+          <article class="education__cert-card reveal">
+            <div class="education__cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <h3 class="education__cert-title">Google AI Fundamentals</h3>
+            <p class="education__cert-issuer">Coursera &bull; Course Completion</p>
+            <div class="education__cert-actions">
+              <a
+                href="assets/images/certificates/GoogleAIFundamentals.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary btn--sm"
+              >
+                View Certificate
+              </a>
+            </div>
+          </article>
+
+          <article class="education__cert-card reveal">
+            <div class="education__cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <h3 class="education__cert-title">IBM &ndash; Participant Certificate</h3>
+            <p class="education__cert-issuer">IBM Dev Day: AI Demystified</p>
+            <div class="education__cert-actions">
+              <a
+                href="assets/images/certificates/IBM%20Certificate.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary btn--sm"
+              >
+                View Certificate
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         9. CONTACT SECTION
+    ================================================================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact__container">
+        <header class="contact__header reveal">
+          <span class="contact__label">GET IN TOUCH</span>
+          <h2 class="contact__heading" id="contact-heading">
+            Let's <span class="contact__heading-accent">Connect</span>
+          </h2>
+          <p class="contact__subtitle">
+            I'm open to connecting with developers, recruiters, and clients to discuss software
+            development opportunities and meaningful projects.
+          </p>
+        </header>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <a href="mailto:sidratahir1069@gmail.com" class="contact__card">
+              <span class="contact__card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <polyline points="22 6 12 13 2 6" />
+                </svg>
+              </span>
+              <span>
+                <span class="contact__card-label">Email</span>
+                <span class="contact__card-value">sidratahir1069@gmail.com</span>
+              </span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/sidratahir05/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact__card"
+            >
+              <span class="contact__card-icon contact__card-icon--violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </span>
+              <span>
+                <span class="contact__card-label">LinkedIn</span>
+                <span class="contact__card-value">linkedin.com/in/sidratahir05</span>
+              </span>
+            </a>
+
+            <a
+              href="https://github.com/sidratahir1069-wq/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact__card"
+            >
+              <span class="contact__card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                </svg>
+              </span>
+              <span>
+                <span class="contact__card-label">GitHub</span>
+                <span class="contact__card-value">github.com/sidratahir1069-wq</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="contact__form-card reveal">
+            <form class="contact__form" id="contact-form" novalidate>
+              <div class="contact__form-row">
+                <div class="contact__field">
+                  <label class="contact__field-label" for="contact-name">Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    class="contact__input"
+                    placeholder="Your name"
+                    required
+                  />
+                </div>
+                <div class="contact__field">
+                  <label class="contact__field-label" for="contact-email">Email</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    class="contact__input"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="contact__field">
+                <label class="contact__field-label" for="contact-subject">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  class="contact__input"
+                  placeholder="How can we work together?"
+                  required
+                />
+              </div>
+
+              <div class="contact__field">
+                <label class="contact__field-label" for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="contact__textarea"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary">Send Message</button>
+
+              <p class="contact__status" id="contact-status" role="status" aria-live="polite">
+                Submitting opens your default email client addressed to sidratahir1069@gmail.com.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================
+       10. FOOTER
+  ==================================================================== -->
+<footer class="footer">
+  <div class="container footer__container reveal">
+    <div class="footer__top">
+      <!-- Column 1: Brand & One-line Intro -->
+      <div class="footer__brand-col">
+        <div class="footer__brand">
+          <span class="footer__logo-badge" aria-hidden="true">ST</span>
+          <div class="footer__brand-text">
+            <span class="footer__name">Sidra Tahir</span>
+            <span class="footer__role">.NET Full Stack Developer</span>
+          </div>
+        </div>
+        <p class="footer__intro">Building clean, reliable web applications with ASP.NET Core and React.</p>
+      </div>
+
+      <!-- Column 2: Quick Links (Single Vertical Column) -->
+      <div class="footer__nav-col">
+        <h3 class="footer__col-title">Quick Links</h3>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="#home" class="footer__nav-link">Home</a>
+          <a href="#about" class="footer__nav-link">About</a>
+          <a href="#skills" class="footer__nav-link">Skills</a>
+          <a href="#experience" class="footer__nav-link">Experience</a>
+          <a href="#projects" class="footer__nav-link">Projects</a>
+          <a href="#education" class="footer__nav-link">Education &amp; Certifications</a>
+          <a href="#contact" class="footer__nav-link">Contact</a>
+        </nav>
+      </div>
+
+      <!-- Column 3: Connect -->
+      <div class="footer__connect-col">
+        <h3 class="footer__col-title">Connect</h3>
+        <div class="footer__socials">
+          <a href="https://www.linkedin.com/in/sidratahir05/" target="_blank" rel="noopener noreferrer" class="footer__icon-btn" aria-label="Visit Sidra Tahir on LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+          </a>
+          <a href="https://github.com/sidratahir1069-wq/" target="_blank" rel="noopener noreferrer" class="footer__icon-btn" aria-label="Visit Sidra Tahir on GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+            </svg>
+          </a>
+          <a href="mailto:sidratahir1069@gmail.com" class="footer__icon-btn" aria-label="Send email to Sidra Tahir" title="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <polyline points="3 7 12 13 21 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer__bottom">
+      <p class="footer__copy">&copy; 2026 Sidra Tahir. All Rights Reserved.</p>
+      <a href="#home" class="footer__back-to-top" aria-label="Back to top">
+        Back to top
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <polyline points="18 15 12 9 6 15" />
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+    <script src="js/projects.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+// ==========================================================================
+// Variables — Dark Futuristic Palette, Typography & Spacing
+// ==========================================================================
+
+// Colors
+$bg-primary: #050816;
+$bg-secondary: #0b1224;
+$bg-surface: rgba(11, 18, 36, 0.72);
+$bg-surface-hover: rgba(15, 24, 48, 0.88);
+
+$accent-cyan: #00f5ff;
+$accent-blue: #3b82f6;
+$accent-violet: #8b5cf6;
+$accent-purple-deep: #4c1d95;
+
+$text-primary: #f8fafc;
+$text-secondary: #cbd5e1;
+$text-muted: #94a3b8;
+
+$border-subtle: rgba(148, 163, 184, 0.14);
+$border-cyan: rgba(0, 245, 255, 0.35);
+$border-violet: rgba(139, 92, 246, 0.35);
+
+// Gradients
+$gradient-cyan-blue: linear-gradient(135deg, $accent-cyan 0%, $accent-blue 100%);
+$gradient-blue-violet: linear-gradient(135deg, $accent-blue 0%, $accent-violet 100%);
+$gradient-futuristic: linear-gradient(135deg, $accent-cyan 0%, $accent-blue 50%, $accent-violet 100%);
+$gradient-navy-purple: linear-gradient(160deg, $bg-primary 0%, $bg-secondary 55%, rgba(76, 29, 149, 0.28) 100%);
+
+// Typography
+$font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+// Layout
+$container-max: 1200px;
+$container-padding: 1.5rem;
+$navbar-height: 76px;
+
+// Radii
+$radius-sm: 8px;
+$radius-md: 14px;
+$radius-lg: 22px;
+$radius-full: 9999px;
+
+// Shadows & Glows
+$glow-cyan: 0 0 24px rgba(0, 245, 255, 0.28);
+$glow-blue: 0 0 28px rgba(59, 130, 246, 0.25);
+$glow-violet: 0 0 32px rgba(139, 92, 246, 0.25);
+$shadow-card: 0 18px 40px -15px rgba(0, 0, 0, 0.65);
+
+// Breakpoints
+$bp-sm: 576px;
+$bp-md: 768px;
+$bp-lg: 992px;
+$bp-xl: 1200px;
+
+// Transitions
+$transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+$transition-base: 0.35s cubic-bezier(0.4, 0, 0.2, 1);

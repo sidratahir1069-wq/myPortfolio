@@ -1,0 +1,13 @@
+{
+  "name": "sidra-tahir-portfolio",
+  "version": "1.0.0",
+  "description": "Professional .NET Full Stack Developer Portfolio for Sidra Tahir",
+  "scripts": {
+    "sass:build": "sass scss/main.scss css/main.css --no-source-map --style=compressed",
+    "sass:watch": "sass --watch scss/main.scss:css/main.css",
+    "build": "npm run sass:build"
+  },
+  "devDependencies": {
+    "sass": "^1.83.0"
+  }
+}

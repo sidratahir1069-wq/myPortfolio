@@ -1,0 +1,246 @@
+// ==========================================================================
+// Education & Certifications Section — Academic Card + 3 Certificate Cards
+// ==========================================================================
+
+.education {
+  position: relative;
+  padding: 5.5rem 0;
+  background: var(--bg-primary);
+  border-top: 1px solid var(--border-subtle);
+  overflow: hidden;
+  scroll-margin-top: $navbar-height;
+
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: 8%;
+    right: -10%;
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(139, 92, 246, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  &__container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 680px;
+  }
+
+  &__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-family: $font-mono;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: $accent-cyan;
+    margin-bottom: 0.65rem;
+
+    &::before {
+      content: '';
+      width: 22px;
+      height: 2px;
+      background: $gradient-cyan-blue;
+      border-radius: $radius-full;
+    }
+  }
+
+  &__heading {
+    font-size: clamp(1.9rem, 3.4vw, 2.65rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    color: var(--text-primary);
+  }
+
+  &__heading-accent {
+    @include gradient-text($gradient-futuristic);
+  }
+
+  // ---------- Education Card ----------
+  &__degree-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    padding: 1.65rem 1.85rem 1.65rem 2.15rem;
+    border-radius: $radius-lg;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: $shadow-card;
+    transition: transform $transition-base, border-color $transition-base, box-shadow $transition-base;
+
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 1.25rem;
+      bottom: 1.25rem;
+      width: 3px;
+      border-radius: $radius-full;
+      background: linear-gradient(180deg, $accent-cyan 0%, $accent-blue 50%, $accent-violet 100%);
+    }
+
+    &:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-cyan);
+      box-shadow: 0 16px 36px rgba(0, 245, 255, 0.1);
+    }
+
+    @include respond-to(sm) {
+      padding: 1.35rem 1.25rem 1.35rem 1.5rem;
+    }
+  }
+
+  &__degree-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  &__degree-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    color: $accent-cyan;
+    background: rgba(0, 245, 255, 0.08);
+    border: 1px solid rgba(0, 245, 255, 0.25);
+
+    svg {
+      width: 22px;
+      height: 22px;
+    }
+  }
+
+  &__degree-title {
+    font-size: clamp(1.15rem, 2vw, 1.35rem);
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+  }
+
+  &__degree-org {
+    font-size: 0.94rem;
+    color: var(--text-secondary);
+  }
+
+  &__status-badge {
+    padding: 0.35rem 0.9rem;
+    border-radius: $radius-full;
+    font-family: $font-mono;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: $accent-cyan;
+    background: rgba(0, 245, 255, 0.08);
+    border: 1px solid rgba(0, 245, 255, 0.32);
+    white-space: nowrap;
+  }
+
+  // ---------- Certifications Grid ----------
+  &__certs-label {
+    font-family: $font-mono;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: -1rem;
+  }
+
+  &__certs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+
+    @include respond-to(lg) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include respond-to(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__cert-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+    padding: 1.45rem;
+    border-radius: $radius-lg;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: $shadow-card;
+    transition: transform $transition-base, border-color $transition-base, box-shadow $transition-base;
+
+    &:nth-child(2) {
+      transition-delay: 0.06s;
+    }
+
+    &:nth-child(3) {
+      transition-delay: 0.12s;
+    }
+
+    &:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-cyan);
+      box-shadow: 0 16px 34px rgba(0, 245, 255, 0.1);
+    }
+  }
+
+  &__cert-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    color: $accent-violet;
+    background: rgba(139, 92, 246, 0.12);
+    border: 1px solid rgba(139, 92, 246, 0.28);
+
+    svg {
+      width: 19px;
+      height: 19px;
+    }
+  }
+
+  &__cert-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.35;
+  }
+
+  &__cert-issuer {
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  &__cert-actions {
+    margin-top: auto;
+    padding-top: 0.35rem;
+  }
+}
